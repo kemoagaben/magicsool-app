@@ -1,13 +1,8 @@
-import Dashboard from './components/Dashboard';
-import AITOChat from './components/AITOChat';
-import EmotiveAvatar from './components/EmotiveAvatar';
+import React from 'react';
+import JusticeMeter from './src/components/JusticeMeter';
 
 function App() {
-  return (
-    <div className="min-h-screen bg-gradient-to-br from-indigo-900 via-purple-900 to-pink-800 text-white">
-      <Dashboard />
-    </div>
-  );
+  return <JusticeMeter />;
 }
 
 export default App;

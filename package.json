@@ -1,15 +1,29 @@
 {
-  "name": "magicsool-app",
+  "name": "universal-justice-meter",
   "version": "1.0.0",
-  "description": "Empatik yapay zeka destekli, ücretsiz eğitim platformu",
-  "main": "src/index.jsx",
+  "description": "A conscience-based evaluation system that measures alignment with absolute moral principles. Open-source justice evaluation tool for humanity.",
+  "main": "public/src/index.jsx",
+  "homepage": ".",
   "scripts": {
     "start": "npm run dev",
     "dev": "react-scripts start",
     "build": "react-scripts build",
-    "test": "jest"
+    "test": "jest",
+    "predeploy": "npm run build",
+    "deploy": "echo 'Build complete. Deploy the build/ folder to your hosting service.'"
   },
-  "keywords": ["education", "AI", "empatic", "free", "learning"],
+  "keywords": [
+    "justice",
+    "ethics",
+    "morality",
+    "human-rights",
+    "animal-rights",
+    "environmental-justice",
+    "universal-principles",
+    "conscience",
+    "evaluation",
+    "open-source"
+  ],
   "author": "Kemo Agaben",
   "license": "MIT",
   "dependencies": {
@@ -19,5 +33,12 @@
   },
   "devDependencies": {
     "jest": "^29.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kemoagaben/magicsool-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kemoagaben/magicsool-app/issues"
   }
 }
